@@ -1,0 +1,11 @@
+   version: 1.3.17
+   endpoints:
+     custom:
+       - name: "FreeModel"
+         baseURL: "https://freemodel.in/v1"
+         apiKey: "user_provided"
+         models:
+           default:
+             - "deepseek-v4.1-flash-1017"
+           fetch: false
+         titleConvo: false
